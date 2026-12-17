@@ -1,8 +1,8 @@
 - 👋 Hi, I’m Boris!
-- 👀 I’m interested in modern data platforms & organizations :) 
-- 🌱 I’m currently learning how to use Databricks.
-- 💞️ I’m looking to collaborate on how to build modern data organizations, such as data mesh.
-- 📫 How to reach me? Drop me an email: boris.dorado@kleegroup.com
+- 👀 I’m interested in Data & AI :) 
+- 🌱 I’m currently learning how to create an analytics agent.
+- 💞️ I’m looking to be more hands-on in my role of Head of Data & AI.
+- 📫 How to reach me? On LinkedIn, and drop a message in the invitation :)
 
 <!---
 boris-dee/boris-dee is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
